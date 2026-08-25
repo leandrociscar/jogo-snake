@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Cobrinha 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="arena">
+    <div class="game-container">
+      <h1><span class="ball-icon">⚽</span> Snake Haaland <span class="ball-icon">⚽</span></h1>
+      <div class="hud">
+        <div class="hud-card">
+          <span class="hud-label">Pontos</span>
+          <span class="hud-value" id="score">0</span>
+        </div>
+        <div class="hud-card">
+          <span class="hud-label">Recorde</span>
+          <span class="hud-value" id="highScore">0</span>
+        </div>
+      </div>
+      <div class="canvas-frame">
+        <canvas id="gameCanvas" width="480" height="480"></canvas>
+      </div>
+      <p class="instructions">Use as setas do teclado (ou WASD) para mover. Pressione Espaço para pausar.</p>
+      <div id="gameOverOverlay" class="overlay hidden">
+        <div class="overlay-content">
+          <h2>Fim de Jogo</h2>
+          <p>Pontuação final: <span id="finalScore">0</span></p>
+          <button id="restartBtn">Jogar Novamente</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
